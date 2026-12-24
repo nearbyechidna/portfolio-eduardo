@@ -73,6 +73,7 @@
   .results .num { font-size:1.5rem; font-weight:600; line-height:1.2; }
   .results span:last-child { color:var(--muted); }
   @media (max-width:560px) { .results > div { grid-template-columns:1fr; } }
+  .secnum { color:var(--muted); } nav .secnum { margin-right:6px; }
   .label { font-size:.875rem; font-weight:500; color:var(--muted); margin:40px 0 -16px; letter-spacing:.04em; }
   body::before { content:""; position:fixed; inset:-10%; z-index:-1; pointer-events:none;
     background:
@@ -123,18 +124,18 @@
     <li><a href="https://www.linkedin.com/in/eduardo-mazieri-5aa53791">LinkedIn</a></li>
     <li><a href="Profile.pdf">CV (PDF)</a></li>
   </ul>
-  <nav aria-label="Sections"><ul class="muted">
-    <li><a href="#approach">Approach</a></li>
-    <li><a href="#work">Work</a></li>
-    <li><a href="#experience">Experience</a></li>
-    <li><a href="#about">About</a></li>
+  <nav aria-label="Sections"><ul>
+    <li><a href="#approach"><span class="secnum" aria-hidden="true">[1]</span> Approach</a></li>
+    <li><a href="#work"><span class="secnum" aria-hidden="true">[2]</span> Work</a></li>
+    <li><a href="#experience"><span class="secnum" aria-hidden="true">[3]</span> Experience</a></li>
+    <li><a href="#about"><span class="secnum" aria-hidden="true">[4]</span> About</a></li>
   </ul></nav>
 </header>
 
 <main>
 
 <section id="approach">
-  <h2>Approach</h2>
+  <h2><span class="secnum" aria-hidden="true">[1]</span> Approach</h2>
   <div class="principles">
     <div><h3>Design as an operational discipline</h3><p>Design adds the most value when it shapes how an organisation works. I frame problems, own initiatives, define and drive adoption of workflows, and turn research into insights, not just design assets.</p></div>
     <div><h3>Fluent in code</h3><p>I’m proficient in frontend development (HTML, CSS and JavaScript), so I speak the same language as developers. We can iterate together instead of handing work over, which has been invaluable when managing projects from design through to delivery.</p></div>
@@ -145,7 +146,7 @@
 </section>
 
 <section id="work" class="case" tabindex="-1">
-  <h2>Selected work</h2>
+  <h2><span class="secnum" aria-hidden="true">[2]</span> Selected work</h2>
 
   <article id="tag">
     <h3>TAG Design System</h3>
@@ -219,7 +220,7 @@
 </section>
 
 <section id="experience">
-  <h2>Experience</h2>
+  <h2><span class="secnum" aria-hidden="true">[3]</span> Experience</h2>
   <div class="row">
     <div class="muted"><time datetime="2022">2022</time> – Present</div>
     <div>
@@ -270,7 +271,7 @@
 
 
 <section id="about">
-  <h2>About</h2>
+  <h2><span class="secnum" aria-hidden="true">[4]</span> About</h2>
   <div class="row">
     <div class="muted">Skills</div>
     <div>Front-end design · Systems design · Accessibility (WCAG) · Interaction design · User research · UX writing · AI</div>
