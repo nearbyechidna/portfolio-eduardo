@@ -46,7 +46,11 @@
   p + p { margin-top:1em; }
   .muted { color:var(--muted); }
   .lead { font-size:1.125rem; margin-top:24px; }
-  nav ul, .contact { list-style:none; display:flex; flex-wrap:wrap; gap:4px 20px; margin-top:24px; }
+  .contact { list-style:none; display:flex; flex-wrap:wrap; gap:4px 20px; margin-top:24px; }
+  nav ul { list-style:none; margin-top:24px; }
+  nav li + li { margin-top:12px; }
+  nav a { font-family:"OpenMono", ui-monospace, "Cascadia Mono", Consolas, monospace; text-decoration:none; }
+  nav a:hover { text-decoration:underline; }
   .row { display:grid; grid-template-columns:140px 1fr; gap:4px 24px; padding:20px 0; border-bottom:1px solid var(--line); }
   .row:last-child { border-bottom:0; }
   .row ul { margin:8px 0 0 18px; }
