@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Eduardo Mazieri — Senior Product Designer</title>
+<title>Eduardo Mazieri — Designer</title>
 <style>
   /* Tokens: same light palette as index.html (--bg #faf6f0, --fg #111, --line #e5e5e5),
      darkened muted text (#4d4d4d) and a darkened sidebar accent (#1e3d4a, lightened
@@ -13,7 +13,7 @@
     --body:#222222;
     --muted:#4d4d4d;
     --line:#dcdcdc;
-    --sidebar-bg:#f7f5f0;
+    --sidebar-bg:#ffffff;
     --accent:#1e3d4a;
     --chartreuse:#ffffff;
   }
@@ -35,11 +35,10 @@
   }
   .page:last-child { page-break-after:auto; break-after:auto; }
 
-  /* Sidebar (was solid dark teal in the LinkedIn export; now a light tint
-     so it prints cleanly on white) */
+  /* Sidebar (was solid dark teal in the LinkedIn export; now plain white,
+     no column rule, so it prints cleanly) */
   .side {
     background:var(--sidebar-bg);
-    border-right:1px solid var(--line);
     padding:11mm 7mm 12mm 10mm;
     color:var(--body);
     -webkit-print-color-adjust:exact; print-color-adjust:exact;
@@ -58,7 +57,6 @@
   .main { padding:11mm 12mm 14mm 10mm; color:var(--body); }
   .main h1 { font-size:27pt; font-weight:500; line-height:1.15; letter-spacing:-.02em; color:var(--ink); }
   .headline { font-size:12.5pt; font-weight:500; margin-top:2mm; color:var(--ink); }
-  .location { font-size:10pt; color:var(--muted); margin-top:1mm; }
   .summary { font-size:11pt; line-height:1.55; margin-top:5mm; max-width:128mm; }
   .rule { width:11mm; height:0; border-top:1.2pt solid var(--accent); margin:6mm 0 4mm; }
   .main h2 { font-size:16pt; font-weight:600; color:var(--accent); margin-bottom:4mm; }
@@ -107,12 +105,16 @@
 <div class="page">
   <aside class="side">
     <section>
+      <h2>Portfolio</h2>
+      <ul>
+        <li><a href="https://eduardomazieri.me/">eduardomazieri.me</a></li>
+      </ul>
+    </section>
+    <section>
       <h2>Contact</h2>
       <ul>
         <li><a href="mailto:edumazieri@gmail.com">edumazieri@gmail.com</a></li>
-        <li><a href="https://eduardomazieri.me/">eduardomazieri.me</a></li>
         <li><a href="https://www.linkedin.com/in/eduardo-mazieri-5aa53791">www.linkedin.com/in/<br>eduardo-mazieri-5aa53791</a></li>
-        <li><a href="https://designsystem.adeccogroup.com">designsystem.<br>adeccogroup.com</a></li>
       </ul>
     </section>
     <section>
@@ -131,18 +133,17 @@
     <section>
       <h2>Languages</h2>
       <ul>
-        <li>Portuguese <span class="sub">(Native or Bilingual)</span></li>
-        <li>English <span class="sub">(Native or Bilingual)</span></li>
+        <li>Portuguese <span class="sub">(Native)</span></li>
+        <li>English <span class="sub">(Bilingual)</span></li>
         <li>Spanish <span class="sub">(Limited Working)</span></li>
-        <li>German <span class="sub">(Elementary)</span></li>
+        <li>German <span class="sub">(Limited Working)</span></li>
       </ul>
     </section>
   </aside>
 
   <main class="main">
     <h1>Eduardo Mazieri</h1>
-    <p class="headline">Senior Product Designer</p>
-    <p class="location">Berlin, Germany</p>
+    <p class="headline">Designer</p>
 
     <p class="summary">I build the systems and processes that let organisations design consistently, from a design system to the AI-assisted workflows that keep it working. Accessible by default, measured by results.</p>
 
@@ -152,7 +153,7 @@
     <article class="job">
       <h3>The Adecco Group</h3>
       <p class="role">Senior User Experience Designer</p>
-      <p class="when">August 2022 – Present · Berlin, Germany</p>
+      <p class="when">August 2022 – Present · <a href="https://designsystem.adeccogroup.com">designsystem.adeccogroup.com</a></p>
       <ul>
         <li>Owned the design system for web, adopted by 100+ products and websites across 60+ countries, defining reusable components, patterns and guidelines that support consistency, accessibility and scalability.</li>
         <li>Owned design initiatives from discovery and scoping through execution and delivery, aligning user needs, business goals and technical requirements.</li>
@@ -169,7 +170,7 @@
     <article class="job">
       <h3>Podigee</h3>
       <p class="role">Senior UX Designer</p>
-      <p class="when">February 2021 – October 2021 · Berlin, Germany</p>
+      <p class="when">February 2021 – October 2021</p>
       <ul>
         <li>Collaborated with stakeholders and developers to define priorities and guide projects from concept to delivery.</li>
         <li>Designed scalable experiences for onboarding and key features, supporting fast iteration.</li>
@@ -207,7 +208,7 @@
     <article class="job">
       <h3>fromAtoB</h3>
       <p class="role">Senior UX Designer</p>
-      <p class="when">November 2017 – January 2021 · Berlin Metropolitan Area</p>
+      <p class="when">November 2017 – January 2021</p>
       <ul>
         <li>Built and maintained a design system to improve consistency, usability and design efficiency.</li>
         <li>Led design across cross-functional teams, aligning on user needs and guiding key product redesigns.</li>
