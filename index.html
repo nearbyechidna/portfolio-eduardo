@@ -47,10 +47,10 @@
   .muted { color:var(--muted); }
   .lead { font-size:1.125rem; margin-top:24px; }
   .contact { list-style:none; display:flex; flex-wrap:wrap; gap:4px 20px; margin-top:24px; }
-  nav ul { list-style:none; margin-top:24px; }
-  nav li + li { margin-top:12px; }
-  nav a { font-family:"OpenMono", ui-monospace, "Cascadia Mono", Consolas, monospace; text-decoration:none; }
-  nav a:hover { text-decoration:underline; }
+  nav ul { list-style:none; margin-top:24px; display:inline-flex; flex-wrap:wrap; gap:4px; padding:4px; border:1px solid var(--line); }
+  nav a { font-family:"OpenMono", ui-monospace, "Cascadia Mono", Consolas, monospace; text-decoration:none; padding:6px 10px; border:1px solid transparent; }
+  nav a:hover { background:var(--glow-a); border-color:var(--muted); }
+  nav a:active { background:var(--line); }
   .row { display:grid; grid-template-columns:140px 1fr; gap:4px 24px; padding:20px 0; border-bottom:1px solid var(--line); }
   .row:last-child { border-bottom:0; }
   .row ul { margin:8px 0 0 18px; }
