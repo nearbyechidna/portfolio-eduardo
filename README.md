@@ -1,7 +1,8 @@
 # Eduardo Mazieri — Portfolio
 
 Personal portfolio site and CV for Eduardo Mazieri, Senior Product Designer.
-Single-file site (`index.html`, inline CSS/JS, no build step) plus `Profile.pdf`.
+Single-file site (`index.html`, inline CSS/JS, no build step) plus
+`CV-eduardo-mazieri.pdf` (source: `CV-eduardo-mazieri.html`).
 
 ## Preview
 
@@ -20,7 +21,9 @@ Then visit `http://localhost:8000`.
   case), Experience, About, plus an accessible image viewer.
 - `img/` — TAG imagery shown on the site (`-full` versions open in the viewer),
   plus `og.jpg`, the 1200x630 social-preview image.
-- `Profile.pdf` — CV (LinkedIn export).
+- `CV-eduardo-mazieri.pdf` — CV, printed from `CV-eduardo-mazieri.html`.
+  Content matches this site; to edit the CV, change the HTML and re-print
+  to PDF — don't edit the PDF directly.
 
 ## Job search (Notion is the source of truth)
 
@@ -65,9 +68,10 @@ AI-assisted). Interview-only material (e.g. failures) stays in Notion.
 
 ## Open items
 
-- `Profile.pdf` still says 70+ countries and “handout” where the site says
-  60+ and “handoff” (60+ confirmed correct). Fix the wording on LinkedIn,
-  re-export the CV, and replace `Profile.pdf` here.
+- The LinkedIn profile itself still says 70+ countries and “handout” where
+  the site and CV say 60+ and “handoff” (60+ confirmed correct). Fix the
+  wording on LinkedIn for consistency; don't re-export over
+  `CV-eduardo-mazieri.pdf` without checking the layout.
 - Hosting decided: GitHub Pages on `eduardomazieri.me`. Remaining: create
   the GitHub repo, push, enable Pages with the custom domain, and point
   DNS at GitHub.
