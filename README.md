@@ -18,7 +18,8 @@ Then visit `http://localhost:8000`.
 
 - `index.html` — the whole site: Approach, Selected work (TAG Design System
   case), Experience, About, plus an accessible image viewer.
-- `img/` — TAG imagery shown on the site (`-full` versions open in the viewer).
+- `img/` — TAG imagery shown on the site (`-full` versions open in the viewer),
+  plus `og.jpg`, the 1200x630 social-preview image.
 - `Profile.pdf` — CV (LinkedIn export).
 
 ## Job search (Notion is the source of truth)
@@ -64,8 +65,9 @@ AI-assisted). Interview-only material (e.g. failures) stays in Notion.
 
 ## Open items
 
-- Country count differs: site says 60+ countries, CV PDF says 70+.
-  Confirm the correct figure, then align both.
-- `Profile.pdf` says “handout” where the site says “handoff” — regenerate
-  the CV export after any wording fixes.
-- Hosting/deploy target not decided yet; site currently runs as a local file.
+- `Profile.pdf` still says 70+ countries and “handout” where the site says
+  60+ and “handoff” (60+ confirmed correct). Fix the wording on LinkedIn,
+  re-export the CV, and replace `Profile.pdf` here.
+- Hosting decided: GitHub Pages on `eduardomazieri.me`. Remaining: create
+  the GitHub repo, push, enable Pages with the custom domain, and point
+  DNS at GitHub.
