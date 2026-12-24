@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Eduardo Mazieri — Senior Product Designer</title>
-<meta name="description" content="Eduardo Mazieri, Senior Product Designer. Design systems, accessibility and interaction design.">
+<meta name="description" content="Eduardo Mazieri, Senior Product Designer. Design systems, accessibility, interaction design and AI-assisted workflows.">
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#faf6f0">
 <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#111111">
 <link rel="canonical" href="https://eduardomazieri.me/">
@@ -12,7 +12,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Eduardo Mazieri">
 <meta property="og:title" content="Eduardo Mazieri — Senior Product Designer">
-<meta property="og:description" content="Design systems, accessibility and interaction design.">
+<meta property="og:description" content="Design systems, accessibility, interaction design and AI-assisted workflows.">
 <meta property="og:url" content="https://eduardomazieri.me/">
 <meta property="og:image" content="https://eduardomazieri.me/img/og.jpg">
 <meta property="og:image:width" content="1200">
@@ -20,7 +20,7 @@
 <meta property="og:image:alt" content="Collage of products built with the TAG Design System.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Eduardo Mazieri — Senior Product Designer">
-<meta name="twitter:description" content="Design systems, accessibility and interaction design.">
+<meta name="twitter:description" content="Design systems, accessibility, interaction design and AI-assisted workflows.">
 <meta name="twitter:image" content="https://eduardomazieri.me/img/og.jpg">
 <link rel="preload" href="fonts/openmono-regular-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -79,6 +79,10 @@
   dt { color:var(--muted); }
   .case h3 { font-size:1.625rem; margin-bottom:8px; }
   .case h3.sub { font-size:1.25rem; font-weight:600; margin:32px 0 8px; }
+  .ai-tiles { display:grid; grid-template-columns:1fr 1fr; gap:16px; }
+  .ai-tiles > div { border:1px solid var(--line); padding:24px; }
+  .ai-tiles h3 { font-size:1.25rem; font-weight:600; margin-bottom:8px; }
+  .ai-tiles p { color:var(--muted); }
   .lead-tight { margin-top:8px; }
   figure.narrow { max-width:440px; }
   .doclist { margin:8px 0 0 16px; }
@@ -89,11 +93,12 @@
   .principles > div:last-child { border-bottom:0; }
   .principles h3 { font-size:1.375rem; font-weight:600; line-height:1.3; margin-bottom:8px; }
   .principles p { color:var(--muted); }
-  .results > div { display:grid; grid-template-columns:184px 1fr; gap:8px 24px; align-items:baseline; padding:16px 0; border-bottom:1px solid color-mix(in srgb, var(--line) 45%, var(--bg)); }
+  .results { display:grid; grid-template-columns:auto 1fr; column-gap:32px; }
+  .results > div { display:grid; grid-template-columns:subgrid; grid-column:1 / -1; align-items:baseline; padding:16px 0; border-bottom:1px solid color-mix(in srgb, var(--line) 45%, var(--bg)); }
   .results > div:last-child { border-bottom:0; }
   .results .num { font-size:1.5rem; font-weight:600; line-height:1.2; }
   .results span:last-child { color:var(--muted); }
-  @media (max-width:560px) { .results > div { grid-template-columns:1fr; } }
+  @media (max-width:560px) { .results { grid-template-columns:1fr; } .results > div { grid-template-columns:1fr; gap:8px 32px; } }
   .secnum { color:var(--muted); opacity:.6; } nav .secnum { margin-right:8px; }
   .label { font-size:.875rem; font-weight:500; color:var(--muted); margin:40px 0 -16px; letter-spacing:.04em; }
   body::before { content:""; position:fixed; inset:-10%; z-index:-1; pointer-events:none; filter:blur(40px);
@@ -108,6 +113,7 @@
   @media (max-width:560px) {
     header { padding-top:40px; }
     .row, dl.facts { grid-template-columns:1fr; }
+    .ai-tiles { grid-template-columns:1fr; }
   }
   @media (max-width:664px) {
     nav ul { flex-direction:column; }
@@ -143,10 +149,10 @@
 <body>
 <a class="skip" href="#work">Skip to work</a>
 <header>
-  <p class="version">v2</p>
+  <p class="version">v3</p>
   <h1>Eduardo Mazieri</h1>
   <p class="muted">Designer</p>
-  <p class="lead">I build the systems and processes that let organisations design consistently, from a design system to the workflows that keep it working. Accessible by default, measured by results.</p>
+  <p class="lead">I build the systems and processes that let organisations design consistently, from a design system to the AI-assisted workflows that keep it working. Accessible by default, measured by results.</p>
   <ul class="contact">
     <li><a href="mailto:edumazieri@gmail.com"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 7l-10 6L2 7"/></svg>E-mail</a></li>
     <li><a href="https://www.linkedin.com/in/eduardo-mazieri-5aa53791"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="2" y="2" width="20" height="20" rx="4"/><circle cx="7.5" cy="7.5" r="1"/><path d="M7.5 10.5V17"/><path d="M11 17v-6.5"/><path d="M11 13.5a2.5 2.5 0 0 1 5 0V17"/></svg>LinkedIn</a></li>
@@ -167,10 +173,19 @@
   <h2><span class="secnum" aria-hidden="true">[1]</span> Approach</h2>
   <div class="principles">
     <div><h3>Design as an operational discipline</h3><p>Design adds the most value when it shapes how an organisation works. I frame problems, own initiatives, define and drive adoption of workflows, and turn research into insights, not just design assets.</p></div>
-    <div><h3>Fluent in code</h3><p>I’m proficient in frontend development (HTML, CSS and JavaScript), so I speak the same language as developers. We can iterate together instead of handing work over, which has been invaluable when managing projects from design through to delivery.</p></div>
+    <div><h3>Fluent in code</h3><p>I’m proficient in front-end development, so I speak the same language as developers. We can iterate together instead of handing work over, which has been invaluable when managing projects from design through to delivery.</p></div>
     <div><h3>Evidence over opinion</h3><p>Decisions are guided by research, measurable goals and metrics, and clear prioritisation frameworks. Testing shows what works; effort and impact decide what comes next.</p></div>
     <div><h3>Accessible by default</h3><p>WCAG is a design input, not a final check.</p></div>
-    <div><h3>AI driven by results, not trends</h3><p>AI strengthens the process: it connects documentation, surfaces gaps early and makes it practical to test more ideas. It supports judgment rather than replacing it. AI tools assist my work, not the other way around.</p></div>
+    <div><h3>AI driven by results</h3><p>AI strengthens the process: it connects documentation, surfaces gaps early and makes it practical to test more ideas. This isn’t chat prompts bolted on — it’s a comprehensive workflow, with context, specialised agents and verification structured around the work, supporting judgment rather than replacing it.</p></div>
+  </div>
+
+  <div id="ai-workflow" class="ai">
+  <div class="ai-tiles">
+    <div><h3>Context foundation</h3><p>Context engineering built on AGENTS.md and project instructions, kept in sync as a single source of truth — current and grounded, never stale.</p></div>
+    <div><h3>Token &amp; cache efficiency</h3><p>Token and context-window optimisation, prompt and context caching, progressive disclosure — only what’s needed, only when needed.</p></div>
+    <div><h3>Skills, hooks &amp; harnesses</h3><p>Reusable skills, lifecycle hooks and custom agent harnesses, with a customised UI shaped around the work — repeatable, enforced, consistent.</p></div>
+    <div><h3>Routed by task, verified</h3><p>Proper model routing per task, specialised subagents under strict guardrails, and human judgment in control — no drift between sources.</p></div>
+  </div>
   </div>
 </section>
 
@@ -197,10 +212,10 @@
 
     <h3 class="sub">Results</h3>
     <div class="results">
-      <div><span class="num">50%</span><span>less time from content production to publishing</span></div>
-      <div><span class="num">5,000%+</span><span>increase in job applications over 3 years</span></div>
-      <div><span class="num">40%</span><span>more client leads generated via the platform</span></div>
-      <div><span class="num">Every quarter</span><span>QXscore improvements across core features</span></div>
+      <div><span class="num">51%</span><span>less time from content production to publishing</span></div>
+      <div><span class="num">5x</span><span>increase in job applications over 3 years</span></div>
+      <div><span class="num">39%</span><span>more client leads generated via the platform</span></div>
+      <div><span class="num">12% QoQ</span><span>QXscore improvements across core features, quarter over quarter</span></div>
     </div>
 
     <h3 class="sub">The problem</h3>
@@ -225,10 +240,10 @@
     <p>I managed the developer roadmap and workflow from start to finish. Every component is documented and linked across the design system hub (zeroheight), Storybook, Azure DevOps, Figma and Confluence, so designers, developers and product owners all work from the same source.</p>
 
     <h3 class="sub">AI-enabled documentation</h3>
-    <p>Documentation spread across five tools goes out of date quickly. I set up AI-enabled workflows to keep it connected and current:</p>
+    <p>Documentation spread across five tools goes out of date quickly. I set up AI-enabled workflows to keep it connected and current, built on the same context-first principles summarised in <a href="#ai-workflow">AI workflow</a>:</p>
     <ul class="doclist">
       <li><strong>Discovery.</strong> AI-assisted desk research and benchmarking keep the team current on best practice, and insights are synthesised across journey maps and dashboards before decisions are made.</li>
-      <li><strong>Drafting.</strong> Component pages, usage guidance and release notes are drafted from the Figma specs and Storybook stories, then reviewed and edited by the team. Measured on three modules, manual vs AI-assisted, documentation took on average 40% less time — with format and terminology checked strictly, so AI-drafted pages keep the team's own vocabulary instead of drifting from it.</li>
+      <li><strong>Drafting.</strong> Component pages, usage guidance and release notes are drafted from the Figma specs and Storybook stories, then reviewed and edited by the team. Format and terminology are checked strictly, so AI-drafted pages keep the team’s own vocabulary instead of drifting from it (40% faster than manual drafting across three measured modules).</li>
       <li><strong>Updating.</strong> When a component changes, the related pages in the hub, Confluence and Azure DevOps are flagged and updated together instead of one by one.</li>
       <li><strong>Checking.</strong> Design linting compares components against checklist.design, WCAG and our own design system guidelines, and automated checks compare design, code and documentation to flag mismatches, missing states and accessibility gaps, so we can see whether each component still works as documented.</li>
       <li><strong>Handoff.</strong> Developers and agencies get consistent, structured specs, which cuts down back-and-forth during iteration.</li>
@@ -260,7 +275,7 @@
         <li>Owned design initiatives from discovery and scoping through execution and delivery, aligning user needs, business goals and technical requirements.</li>
         <li>Provided WCAG accessibility expertise to design decisions, helping teams translate requirements into practical, usable experiences.</li>
         <li>Built processes for clear communication, feedback and iteration across design, development and internal stakeholders.</li>
-        <li>Implemented AI-enabled workflows for documentation, handoff and iteration.</li>
+        <li>Implemented AI-enabled workflows that keep documentation current and in sync across tools — grounded in source specs, with terminology, format and accessibility drift checked on every AI-drafted page.</li>
       </ul>
     </div>
   </div>
@@ -303,15 +318,15 @@
   <h2><span class="secnum" aria-hidden="true">[4]</span> About</h2>
   <div class="row">
     <div class="muted">Skills</div>
-    <div>Front-end design · Systems design · Accessibility (WCAG) · Interaction design · User research · UX writing · AI</div>
+    <div>Systems design · Accessibility (WCAG) · Interaction design · Design tokens · User research · UX writing · Journey mapping · Front-end</div>
   </div>
   <div class="row">
-    <div class="muted">Frontend</div>
-    <div>HTML · CSS · JavaScript</div>
+    <div class="muted">AI &amp; code</div>
+    <div>AI-assisted workflows (context engineering · skills · hooks · subagents · orchestration · guardrails · evals) · HTML · CSS · JavaScript</div>
   </div>
   <div class="row">
     <div class="muted">Tools</div>
-    <div>Figma · Storybook · zeroheight · Azure DevOps · Confluence · Notion · UserTesting.com · Devin · Claude Code · OpenCode · OpenRouter · Perplexity</div>
+    <div>Design &amp; documentation: Figma, Storybook, zeroheight, Azure DevOps, Confluence, Notion · Research: UserTesting.com · Build &amp; deploy: GitHub, Vercel · AI: Devin, Claude Code, OpenCode, OpenRouter, Perplexity</div>
   </div>
 </section>
 
