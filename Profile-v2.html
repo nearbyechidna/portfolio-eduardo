@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eduardo Mazieri — Senior Product Designer</title>
+<style>
+  /* Tokens: same light palette as index.html (--bg #faf6f0, --fg #111, --line #e5e5e5),
+     darkened muted text (#4d4d4d) and a darkened sidebar accent (#1e3d4a, lightened
+     from the old CV's #263f4a sidebar) so everything passes 4.5:1 on white. */
+  :root {
+    --ink:#111111;
+    --body:#222222;
+    --muted:#4d4d4d;
+    --line:#dcdcdc;
+    --sidebar-bg:#f7f5f0;
+    --accent:#1e3d4a;
+    --chartreuse:#ffffff;
+  }
+  @font-face { font-family:"Inter"; src:url("fonts/inter-latin.woff2") format("woff2"); font-weight:100 900; font-style:normal; font-display:swap; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  html { background:#e4e4e4; }
+  body { font-family:"Inter", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; color:var(--ink); }
+  @page { size:A4; margin:0; }
+  a { color:inherit; text-underline-offset:2px; text-decoration-color:#9a9a9a; }
+  a:hover { color:var(--accent); }
+  :focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+
+  .page {
+    width:210mm; height:296mm;
+    display:grid; grid-template-columns:64mm 1fr;
+    background:var(--chartreuse);
+    overflow:hidden; position:relative;
+    page-break-after:always; break-after:page;
+  }
+  .page:last-child { page-break-after:auto; break-after:auto; }
+
+  /* Sidebar (was solid dark teal in the LinkedIn export; now a light tint
+     so it prints cleanly on white) */
+  .side {
+    background:var(--sidebar-bg);
+    border-right:1px solid var(--line);
+    padding:11mm 7mm 12mm 10mm;
+    color:var(--body);
+    -webkit-print-color-adjust:exact; print-color-adjust:exact;
+  }
+  .side section + section { margin-top:9mm; }
+  .side h2 { font-size:11pt; font-weight:600; color:var(--accent); margin-bottom:3.5mm; }
+  .side ul { list-style:none; }
+  .side li { font-size:9pt; line-height:1.5; padding:0.6mm 0; overflow-wrap:anywhere; }
+  .side li .sub { color:var(--muted); }
+  .side p { font-size:9pt; line-height:1.5; padding:0.6mm 0; }
+  .side p + p { margin-top:1mm; }
+  .side .group { font-size:9pt; line-height:1.5; padding:0.6mm 0; }
+  .side .group b { font-weight:600; color:var(--ink); }
+
+  /* Main column */
+  .main { padding:11mm 12mm 14mm 10mm; color:var(--body); }
+  .main h1 { font-size:27pt; font-weight:500; line-height:1.15; letter-spacing:-.02em; color:var(--ink); }
+  .headline { font-size:12.5pt; font-weight:500; margin-top:2mm; color:var(--ink); }
+  .location { font-size:10pt; color:var(--muted); margin-top:1mm; }
+  .summary { font-size:11pt; line-height:1.55; margin-top:5mm; max-width:128mm; }
+  .rule { width:11mm; height:0; border-top:1.2pt solid var(--accent); margin:6mm 0 4mm; }
+  .main h2 { font-size:16pt; font-weight:600; color:var(--accent); margin-bottom:4mm; }
+
+  .job + .job { margin-top:6mm; }
+  .job h3 { font-size:12.5pt; font-weight:600; color:var(--ink); }
+  .job .role { font-size:11pt; margin-top:0.8mm; }
+  .job .when { font-size:9.5pt; color:var(--muted); margin-top:0.8mm; }
+  .job ul { margin:2.5mm 0 0 5mm; }
+  .job li { font-size:10.5pt; line-height:1.5; }
+  .job li + li { margin-top:1.4mm; }
+  .job .plain { font-size:10.5pt; line-height:1.5; margin-top:2mm; }
+
+  /* TAG results strip: numbers and labels verbatim from index.html */
+  .results {
+    margin-top:4mm; padding:3.5mm 4mm;
+    background:var(--sidebar-bg); border:1px solid var(--line);
+    font-size:9.5pt; line-height:1.55; color:var(--body);
+    -webkit-print-color-adjust:exact; print-color-adjust:exact;
+  }
+  .results .num { font-size:11pt; font-weight:600; color:var(--accent); white-space:nowrap; }
+
+  .approach li { font-size:10.5pt; line-height:1.5; }
+  .approach li + li { margin-top:2.5mm; }
+  .approach b { color:var(--ink); }
+
+  .edu { font-size:10.5pt; line-height:1.5; margin-top:1mm; }
+  .edu .when { color:var(--muted); }
+
+  .pageno { position:absolute; right:12mm; bottom:8mm; font-size:8.5pt; color:var(--muted); }
+
+  @media screen {
+    body { padding:28px 0 40px; }
+    .page { margin:0 auto 28px; box-shadow:0 2px 18px rgba(0,0,0,.28); }
+  }
+  @media print {
+    html { background:#ffffff; }
+    body { padding:0; }
+    .page { margin:0; box-shadow:none; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ============ PAGE 1 ============ -->
+<div class="page">
+  <aside class="side">
+    <section>
+      <h2>Contact</h2>
+      <ul>
+        <li><a href="mailto:edumazieri@gmail.com">edumazieri@gmail.com</a></li>
+        <li><a href="https://eduardomazieri.me/">eduardomazieri.me</a></li>
+        <li><a href="https://www.linkedin.com/in/eduardo-mazieri-5aa53791">www.linkedin.com/in/<br>eduardo-mazieri-5aa53791</a></li>
+        <li><a href="https://designsystem.adeccogroup.com">designsystem.<br>adeccogroup.com</a></li>
+      </ul>
+    </section>
+    <section>
+      <h2>Skills</h2>
+      <ul>
+        <li>Systems design</li>
+        <li>Accessibility (WCAG)</li>
+        <li>Interaction design</li>
+        <li>Design tokens</li>
+        <li>User research</li>
+        <li>UX writing</li>
+        <li>Journey mapping</li>
+        <li>Front-end</li>
+      </ul>
+    </section>
+    <section>
+      <h2>Languages</h2>
+      <ul>
+        <li>Portuguese <span class="sub">(Native or Bilingual)</span></li>
+        <li>English <span class="sub">(Native or Bilingual)</span></li>
+        <li>Spanish <span class="sub">(Limited Working)</span></li>
+        <li>German <span class="sub">(Elementary)</span></li>
+      </ul>
+    </section>
+  </aside>
+
+  <main class="main">
+    <h1>Eduardo Mazieri</h1>
+    <p class="headline">Senior Product Designer</p>
+    <p class="location">Berlin, Germany</p>
+
+    <p class="summary">I build the systems and processes that let organisations design consistently, from a design system to the AI-assisted workflows that keep it working. Accessible by default, measured by results.</p>
+
+    <div class="rule"></div>
+    <h2>Experience</h2>
+
+    <article class="job">
+      <h3>The Adecco Group</h3>
+      <p class="role">Senior User Experience Designer</p>
+      <p class="when">August 2022 – Present · Berlin, Germany</p>
+      <ul>
+        <li>Owned the design system for web, adopted by 100+ products and websites across 60+ countries, defining reusable components, patterns and guidelines that support consistency, accessibility and scalability.</li>
+        <li>Owned design initiatives from discovery and scoping through execution and delivery, aligning user needs, business goals and technical requirements.</li>
+        <li>Provided WCAG accessibility expertise to design decisions, helping teams translate requirements into practical, usable experiences.</li>
+        <li>Built processes for clear communication, feedback and iteration across design, development and internal stakeholders.</li>
+        <li>Implemented AI-enabled workflows that keep documentation current and in sync across tools — grounded in source specs, with terminology, format and accessibility drift checked on every AI-drafted page.</li>
+      </ul>
+      <p class="results"><span class="num">51%</span> less time from content production to publishing ·
+      <span class="num">5x</span> increase in job applications over 3 years ·
+      <span class="num">39%</span> more client leads generated via the platform ·
+      <span class="num">12% QoQ</span> QXscore improvements across core features, quarter over quarter</p>
+    </article>
+
+    <article class="job">
+      <h3>Podigee</h3>
+      <p class="role">Senior UX Designer</p>
+      <p class="when">February 2021 – October 2021 · Berlin, Germany</p>
+      <ul>
+        <li>Collaborated with stakeholders and developers to define priorities and guide projects from concept to delivery.</li>
+        <li>Designed scalable experiences for onboarding and key features, supporting fast iteration.</li>
+        <li>Maintained end-to-end customer journey maps to identify opportunities for improvement.</li>
+      </ul>
+    </article>
+  </main>
+  <p class="pageno">Page 1 of 2</p>
+</div>
+
+<!-- ============ PAGE 2 ============ -->
+<div class="page">
+  <aside class="side">
+    <section>
+      <h2>AI &amp; code</h2>
+      <p>AI-assisted workflows (context engineering · skills · hooks · subagents · orchestration · guardrails · evals) · HTML · CSS · JavaScript</p>
+    </section>
+    <section>
+      <h2>Tools</h2>
+      <p class="group"><b>Design &amp; documentation:</b> Figma, Storybook, zeroheight, Azure DevOps, Confluence, Notion</p>
+      <p class="group"><b>Research:</b> UserTesting.com</p>
+      <p class="group"><b>Build &amp; deploy:</b> GitHub, Vercel</p>
+      <p class="group"><b>AI:</b> Devin, Claude Code, OpenCode, OpenRouter, Perplexity</p>
+    </section>
+    <section>
+      <h2>Certifications</h2>
+      <ul>
+        <li>Google AdWords &amp; Google Analytics</li>
+        <li>Service Design and Management</li>
+      </ul>
+    </section>
+  </aside>
+
+  <main class="main">
+    <article class="job">
+      <h3>fromAtoB</h3>
+      <p class="role">Senior UX Designer</p>
+      <p class="when">November 2017 – January 2021 · Berlin Metropolitan Area</p>
+      <ul>
+        <li>Built and maintained a design system to improve consistency, usability and design efficiency.</li>
+        <li>Led design across cross-functional teams, aligning on user needs and guiding key product redesigns.</li>
+        <li>Conducted user interviews, usability testing and data analysis to inform design decisions.</li>
+      </ul>
+    </article>
+
+    <article class="job">
+      <h3>Web and e-commerce design</h3>
+      <p class="when">Earlier</p>
+      <p class="plain">E-commerce, landing pages and hotsites for brands including Aerial Society, Your Last Straw, Xodó, Pharmapoint, Inellare and IgualSQN.</p>
+    </article>
+
+    <div class="rule"></div>
+    <h2>Education</h2>
+    <p class="edu"><strong>Escola Superior de Propaganda e Marketing</strong><br>
+    Bachelor's degree, Communication, General · <span class="when">(2007 - 2011)</span></p>
+
+    <div class="rule"></div>
+    <h2>Approach</h2>
+    <ul class="approach" style="margin-left:5mm;">
+      <li><b>Design as an operational discipline.</b> Design adds the most value when it shapes how an organisation works. I frame problems, own initiatives, define and drive adoption of workflows, and turn research into insights, not just design assets.</li>
+      <li><b>Fluent in code.</b> I’m proficient in front-end development, so I speak the same language as developers. We can iterate together instead of handing work over, which has been invaluable when managing projects from design through to delivery.</li>
+      <li><b>Evidence over opinion.</b> Decisions are guided by research, measurable goals and metrics, and clear prioritisation frameworks. Testing shows what works; effort and impact decide what comes next.</li>
+      <li><b>Accessible by default.</b> WCAG is a design input, not a final check.</li>
+      <li><b>AI driven by results.</b> AI strengthens the process: it connects documentation, surfaces gaps early and makes it practical to test more ideas. This isn’t chat prompts bolted on — it’s a comprehensive workflow, with context, specialised agents and verification structured around the work, supporting judgment rather than replacing it.</li>
+    </ul>
+  </main>
+  <p class="pageno">Page 2 of 2</p>
+</div>
+
+</body>
+</html>
