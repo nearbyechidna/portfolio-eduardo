@@ -1,0 +1,375 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eduardo Mazieri — Senior Product Designer</title>
+<meta name="description" content="Eduardo Mazieri, Senior Product Designer. Design systems, accessibility and interaction design.">
+<style>
+  :root { --fg:#111; --muted:#666; --line:#e5e5e5; --bg:#fff; --glow-a:#eef1f6; --glow-b:#f4f0ee; --glow-c:#eef3f1; --grain:.045; }
+  @media (prefers-color-scheme: dark) { :root { --fg:#eee; --muted:#999; --line:#2a2a2a; --bg:#111; --glow-a:#181b22; --glow-b:#1c1918; --glow-c:#161c1a; --grain:.07; } }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  html { -webkit-text-size-adjust:100%; background:var(--bg); }
+  body { font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; color:var(--fg); background:transparent; }
+  main { max-width:680px; margin:0 auto; padding:64px 24px 96px; }
+  a { color:inherit; text-underline-offset:3px; }
+  a:hover { color:var(--muted); }
+  :focus-visible { outline:2px solid currentColor; outline-offset:3px; }
+  .skip { position:absolute; left:-9999px; } .skip:focus { left:16px; top:16px; }
+  h1 { font-size:1.5rem; font-weight:600; line-height:1.3; }
+  h2 { font-size:.8125rem; font-weight:500; color:var(--muted); margin:72px 0 24px; padding-top:16px; border-top:1px solid var(--line); }
+  h3 { font-size:1rem; font-weight:600; }
+  p + p { margin-top:1em; }
+  .muted { color:var(--muted); }
+  .lead { font-size:1.125rem; margin-top:24px; }
+  nav ul, .contact { list-style:none; display:flex; flex-wrap:wrap; gap:4px 20px; margin-top:24px; }
+  .row { display:grid; grid-template-columns:140px 1fr; gap:4px 24px; padding:20px 0; border-bottom:1px solid var(--line); }
+  .row:last-child { border-bottom:0; }
+  .row ul { margin:8px 0 0 18px; }
+  .row li + li { margin-top:4px; }
+  figure { margin:32px 0; }
+  figure img { width:100%; height:auto; display:block; border:1px solid var(--line); }
+  figcaption { font-size:.8125rem; color:var(--muted); margin-top:8px; }
+  .wide { width:min(1040px, calc(100vw - 48px)); margin-left:50%; transform:translateX(-50%); }
+  dl.facts { display:grid; grid-template-columns:140px 1fr; gap:6px 24px; margin:24px 0; font-size:.9375rem; }
+  dt { color:var(--muted); }
+  .case h3 { font-size:1.25rem; margin-bottom:4px; }
+  .case h4 { font-size:1rem; font-weight:600; margin:32px 0 8px; }
+  .plain { list-style:none; } .plain li + li { margin-top:6px; }
+  .cols { columns:2; column-gap:24px; list-style:none; } .cols li { break-inside:avoid; margin-bottom:4px; }
+  .principles > div { padding:20px 0; border-bottom:1px solid color-mix(in srgb, var(--line) 45%, var(--bg)); }
+  .principles > div:first-child { padding-top:0; }
+  .principles > div:last-child { border-bottom:0; }
+  .principles h3 { font-size:1.0625rem; font-weight:600; line-height:1.3; margin-bottom:6px; }
+  .principles p { color:var(--muted); }
+  .results > div { display:grid; grid-template-columns:180px 1fr; gap:4px 24px; align-items:baseline; padding:14px 0; border-bottom:1px solid color-mix(in srgb, var(--line) 45%, var(--bg)); }
+  .results > div:last-child { border-bottom:0; }
+  .results .num { font-size:1.5rem; font-weight:600; line-height:1.2; }
+  .results span:last-child { color:var(--muted); }
+  @media (max-width:560px) { .results > div { grid-template-columns:1fr; } }
+  .label { font-size:.8125rem; font-weight:500; color:var(--muted); margin:40px 0 -16px; text-transform:uppercase; letter-spacing:.04em; }
+  body::before { content:""; position:fixed; inset:-10%; z-index:-1; pointer-events:none; filter:blur(40px);
+    background:
+      radial-gradient(80vw 70vh at 8% 0%, color-mix(in srgb, var(--glow-a) 100%, transparent) 0%, color-mix(in srgb, var(--glow-a) 70%, transparent) 25%, color-mix(in srgb, var(--glow-a) 38%, transparent) 50%, color-mix(in srgb, var(--glow-a) 12%, transparent) 75%, transparent 100%),
+      radial-gradient(70vw 80vh at 100% 35%, color-mix(in srgb, var(--glow-b) 100%, transparent) 0%, color-mix(in srgb, var(--glow-b) 70%, transparent) 25%, color-mix(in srgb, var(--glow-b) 38%, transparent) 50%, color-mix(in srgb, var(--glow-b) 12%, transparent) 75%, transparent 100%),
+      radial-gradient(90vw 70vh at 30% 100%, color-mix(in srgb, var(--glow-c) 100%, transparent) 0%, color-mix(in srgb, var(--glow-c) 70%, transparent) 25%, color-mix(in srgb, var(--glow-c) 38%, transparent) 50%, color-mix(in srgb, var(--glow-c) 12%, transparent) 75%, transparent 100%),
+      var(--bg); }
+  body::after { content:""; position:fixed; inset:0; z-index:-1; pointer-events:none; opacity:var(--grain);
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .6 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); }
+  footer { margin-top:96px; font-size:.8125rem; color:var(--muted); }
+  @media (max-width:560px) {
+    main { padding-top:40px; }
+    .row, dl.facts { grid-template-columns:1fr; }
+    .cols { columns:1; }
+  }
+  /* Image viewer */
+  .zoomable { display:block; width:100%; padding:0; border:0; background:none; cursor:zoom-in; position:relative; }
+  .zoomable img { transition:opacity .15s; }
+  .zoomable:hover img { opacity:.92; }
+  .zoomable .hint { position:absolute; right:8px; bottom:8px; font-size:.75rem; line-height:1; padding:6px 8px; background:var(--bg); color:var(--fg); border:1px solid var(--line); opacity:0; transition:opacity .15s; }
+  .zoomable:hover .hint, .zoomable:focus-visible .hint { opacity:1; }
+  @media (hover:none) { .zoomable .hint { opacity:1; } }
+  dialog.viewer { position:fixed; inset:0; width:100vw; height:100dvh; max-width:none; max-height:none; margin:0; padding:0; border:0; background:var(--bg); color:var(--fg); overflow:hidden; }
+  dialog.viewer[open] { display:flex; flex-direction:column; }
+  dialog.viewer::backdrop { background:var(--bg); }
+  .viewer-stage { position:relative; flex:1 1 auto; min-height:0; overflow:hidden; touch-action:none; cursor:zoom-in; display:flex; align-items:center; justify-content:center; }
+  .viewer-stage.zoomed { cursor:grab; }
+  .viewer-stage.dragging { cursor:grabbing; }
+  .viewer-stage img { max-width:calc(100% - 32px); max-height:calc(100% - 32px); pointer-events:none; width:auto; height:auto; border:0; transform-origin:0 0; will-change:transform; user-select:none; -webkit-user-drag:none; }
+  .viewer-bar { flex:0 0 auto; display:flex; gap:8px; align-items:center; padding:12px 16px; background:var(--bg); z-index:1; }
+  .viewer-bar.top { justify-content:space-between; border-bottom:1px solid var(--line); }
+  .viewer-bar.bottom { justify-content:center; border-top:1px solid var(--line); }
+  .viewer-caption { flex:1 1 auto; min-width:0; font-size:.8125rem; color:var(--muted); overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+  .viewer button { flex:0 0 auto; font:inherit; font-size:.875rem; color:var(--fg); background:var(--bg); border:1px solid var(--line); min-width:44px; min-height:44px; padding:0 12px; cursor:pointer; }
+  .viewer button:hover { border-color:var(--muted); }
+  .viewer output { min-width:56px; text-align:center; font-size:.875rem; font-variant-numeric:tabular-nums; }
+  .sr-only { position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0; }
+  @media (prefers-reduced-motion:reduce) { .zoomable img, .zoomable .hint { transition:none; } }
+</style>
+</head>
+<body>
+<a class="skip" href="#work">Skip to work</a>
+<main>
+
+<header>
+  <h1>Eduardo Mazieri</h1>
+  <p class="muted">Designer</p>
+  <p class="lead">I build the systems and processes that let organisations design consistently, from a design system to the workflows that keep it working. Accessible by default, measured by results.</p>
+  <ul class="contact">
+    <li><a href="mailto:edumazieri@gmail.com">E-mail</a></li>
+    <li><a href="https://www.linkedin.com/in/eduardo-mazieri-5aa53791">LinkedIn</a></li>
+    <li><a href="Profile.pdf">CV (PDF)</a></li>
+  </ul>
+  <nav aria-label="Sections"><ul class="muted">
+    <li><a href="#approach">Approach</a></li>
+    <li><a href="#work">Work</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#about">About</a></li>
+  </ul></nav>
+</header>
+
+<section id="approach">
+  <h2>Approach</h2>
+  <div class="principles">
+    <div><h3>Design as an operational discipline</h3><p>Design adds the most value when it shapes how an organisation works. I frame problems, own initiatives, define and drive adoption of workflows, and turn research into insights, not just design assets.</p></div>
+    <div><h3>Fluent in code</h3><p>I’m proficient in frontend development (HTML, CSS and JavaScript), so I speak the same language as developers. We can iterate together instead of handing work over, which has been invaluable when managing projects from design through to delivery.</p></div>
+    <div><h3>Evidence over opinion</h3><p>Decisions are guided by research, measurable goals and metrics, and clear prioritisation frameworks. Testing shows what works; effort and impact decide what comes next.</p></div>
+    <div><h3>Accessible by default</h3><p>WCAG is a design input, not a final check.</p></div>
+    <div><h3>AI driven by results, not trends</h3><p>AI strengthens the process: it connects documentation, surfaces gaps early and makes it practical to test more ideas. It supports judgment rather than replacing it. AI tools assist my work, not the other way around.</p></div>
+  </div>
+</section>
+
+<section id="work" class="case">
+  <h2>Selected work</h2>
+
+  <article id="tag">
+    <h3>TAG Design System</h3>
+    <p class="muted">The Adecco Group · 2022–present · <a href="https://designsystem.adeccogroup.com">designsystem.adeccogroup.com</a></p>
+
+    <figure class="wide">
+      <img src="img/tag-cover.jpg" data-full="img/tag-cover-full.jpg" width="2000" height="553" alt="Collage of products built with the TAG Design System: Adecco, LHH and Akkodis web pages, a recruitment dashboard, a career assistant and job application forms.">
+      <figcaption>Products and channels across Adecco, Akkodis, LHH and Pontoon built on the system.</figcaption>
+    </figure>
+
+    <p class="lead" style="margin-top:8px"><strong>Adopted by 100+ products and websites across multiple global business units in 60+ countries.</strong></p>
+
+    <dl class="facts">
+      <dt>Role</dt><dd>Owner of the design system for web</dd>
+      <dt>Web platform</dt><dd>The group-wide web platform used by every business unit</dd>
+      <dt>Brands</dt><dd>Adecco, Akkodis, LHH, Pontoon, Badenoch + Clark, Office Angels and more</dd>
+      <dt>Focus</dt><dd>Governance, web library, guidelines, WCAG accessibility, journey maps, optimisation efforts, roadmap, major initiatives, AI-enabled workflows and skills</dd>
+    </dl>
+
+    <h4>Results</h4>
+    <div class="results">
+      <div><span class="num">50%</span><span>less time from content production to publishing</span></div>
+      <div><span class="num">5,000%+</span><span>increase in job applications over 3 years</span></div>
+      <div><span class="num">40%</span><span>more client leads generated via the platform</span></div>
+      <div><span class="num">Every quarter</span><span>QXscore improvements across core features</span></div>
+    </div>
+
+    <h4>The problem</h4>
+    <p>The Adecco Group runs dozens of brands, products and markets. Teams were solving the same interface problems in parallel, with inconsistent results, uneven accessibility and costly external tools. The group needed one shared foundation that could carry many brands without flattening them.</p>
+
+    <h4>What I owned</h4>
+    <p>There was no group-wide web platform before. We built it from the ground up, and I was involved from the early concept phase. I owned the design system for web that the platform is built on, and every business unit now uses it to run its websites. One set of components, patterns and guidelines now sits behind all of them.</p>
+    <p>The system is structured as an experience architecture: brand-agnostic foundations and design tokens at the base, then components, modules and templates, with brand foundations applied for flexible theming.</p>
+
+    <figure style="max-width:440px">
+      <img src="img/tag-architecture.jpg" data-full="img/tag-architecture-full.jpg" width="1400" height="1949" loading="lazy" alt="Experience Architecture diagram: User Interface layers (Foundation, Components, Modules), User Experience layers (Flow, Features, UX Moments), Customer Experience layers (Stages, Product, Platform) and Integrated Experience (Portfolio).">
+      <figcaption>The experience architecture, from foundations up to the full product portfolio.</figcaption>
+    </figure>
+
+    <p class="label">Key decisions</p>
+    <h4>Decision 1 — A shared process to build pages on the platform</h4>
+    <p>Pages were being built in different ways in different markets, often with external tools. I defined the process and built templates for communication between design, marketing and development, so any team could brief, design and build pages correctly on the platform. This moved work off external tools and saved the company significant cost.</p>
+    <p>A process only matters if people use it. We went around the world onboarding teams market by market, which is how the system reached its current adoption.</p>
+
+    <h4>Decision 2 — One web library and one set of standards for every brand</h4>
+    <p>I started and owned the initiative to centralise the web library and standardise guidelines across all brands: content, assets, information architecture and accessibility. Instead of one library per brand, brands now share the same building blocks and apply their own foundations on top.</p>
+    <p>I managed the developer roadmap and workflow from start to finish. Every component is documented and linked across the design system hub (zeroheight), Storybook, Azure DevOps, Figma and Confluence, so designers, developers and product owners all work from the same source.</p>
+
+    <h4>AI-enabled documentation</h4>
+    <p>Documentation spread across five tools goes out of date quickly. I set up AI-enabled workflows to keep it connected and current:</p>
+    <ul style="margin:8px 0 0 18px">
+      <li><strong>Drafting.</strong> Component pages, usage guidance and release notes are drafted from the Figma specs and Storybook stories, then reviewed and edited by the team.</li>
+      <li><strong>Updating.</strong> When a component changes, the related pages in the hub, Confluence and Azure DevOps are flagged and updated together instead of one by one.</li>
+      <li><strong>Checking.</strong> Automated checks compare design, code and documentation and flag mismatches, missing states and accessibility gaps, so we can see whether each component still works as documented.</li>
+      <li><strong>Handoff.</strong> Developers and agencies get consistent, structured specs, which cuts down back-and-forth during iteration.</li>
+    </ul>
+
+    <h4>Decision 3 — An optimisation hub tied to the journey map</h4>
+    <p>Research and testing were happening in isolated pockets. I started the optimisation hub and its initiatives: A/B testing, usability testing, surveys and other research. I connected it to the customer journey map, so problems and opportunities are tracked against specific user journeys rather than in a backlog with no context.</p>
+    <p>Each item is prioritised by effort and impact, giving teams across the group a shared, evidence-based view of what to fix next.</p>
+
+    <h4>Accessibility as a default</h4>
+    <p>I provided WCAG expertise to design decisions, translating requirements into practical, usable patterns, and documented the scope, process, tooling and a testing checklist so accessibility is built in rather than checked after the fact.</p>
+
+    <figure>
+      <img src="img/tag-components.jpg" width="1584" height="419" loading="lazy" alt="Overview banner of the TAG Design System component library.">
+      <figcaption>50+ documented components, from accordion to tree view.</figcaption>
+    </figure>
+  </article>
+</section>
+
+<section id="experience">
+  <h2>Experience</h2>
+  <div class="row">
+    <div class="muted">2022 – Present</div>
+    <div>
+      <h3>The Adecco Group</h3>
+      <p class="muted">Senior User Experience Designer</p>
+      <ul>
+        <li>Owned the design system for web, adopted by 100+ products and websites across 60+ countries, defining reusable components, patterns and guidelines that support consistency, accessibility and scalability.</li>
+        <li>Owned design initiatives from discovery and scoping through execution and delivery, aligning user needs, business goals and technical requirements.</li>
+        <li>Provided WCAG accessibility expertise to design decisions, helping teams translate requirements into practical, usable experiences.</li>
+        <li>Built processes for clear communication, feedback and iteration across design, development and internal stakeholders.</li>
+        <li>Implemented AI-enabled workflows for documentation, handoff and iteration.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="row">
+    <div class="muted">2021</div>
+    <div>
+      <h3>Podigee</h3>
+      <p class="muted">Senior UX Designer</p>
+      <ul>
+        <li>Collaborated with stakeholders and developers to define priorities and guide projects from concept to delivery.</li>
+        <li>Designed scalable experiences for onboarding and key features, supporting fast iteration.</li>
+        <li>Maintained end-to-end customer journey maps to identify opportunities for improvement.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="row">
+    <div class="muted">2017 – 2021</div>
+    <div>
+      <h3>fromAtoB</h3>
+      <p class="muted">Senior UX Designer</p>
+      <ul>
+        <li>Built and maintained a design system to improve consistency, usability and design efficiency.</li>
+        <li>Led design across cross-functional teams, aligning on user needs and guiding key product redesigns.</li>
+        <li>Conducted user interviews, usability testing and data analysis to inform design decisions.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="row">
+    <div class="muted">Earlier</div>
+    <div>
+      <h3>Web and e-commerce design</h3>
+      <p class="muted">E-commerce, landing pages and hotsites for brands including Aerial Society, Your Last Straw, Xodó, Pharmapoint, Inellare and IgualSQN.</p>
+    </div>
+  </div>
+</section>
+
+
+
+<section id="about">
+  <h2>About</h2>
+  <div class="row">
+    <div class="muted">Skills</div>
+    <div>Front-end design · Systems design · Accessibility (WCAG) · Interaction design · User research · UX writing · AI</div>
+  </div>
+  <div class="row">
+    <div class="muted">Frontend</div>
+    <div>HTML · CSS · JavaScript</div>
+  </div>
+  <div class="row">
+    <div class="muted">Tools</div>
+    <div>Figma · Storybook · zeroheight · Azure DevOps · Confluence · Notion · UserTesting.com · Devin · Claude Code · OpenCode · OpenRouter · Perplexity</div>
+  </div>
+</section>
+
+<footer>
+  <p><a href="mailto:edumazieri@gmail.com">edumazieri@gmail.com</a></p>
+  <p>TAG Design System imagery © The Adecco Group.</p>
+</footer>
+</main>
+
+<dialog class="viewer" id="viewer" aria-labelledby="viewer-title" aria-describedby="viewer-help">
+  <div class="viewer-bar top">
+    <p class="viewer-caption" id="viewer-title"></p>
+    <button type="button" data-act="close" aria-label="Close image viewer">Close</button>
+  </div>
+  <div class="viewer-stage" id="viewer-stage"><img id="viewer-img" alt=""></div>
+  <div class="viewer-bar bottom" role="group" aria-label="Zoom controls">
+    <button type="button" data-act="out" aria-label="Zoom out">−</button>
+    <output id="viewer-level" aria-live="polite">100%</output>
+    <button type="button" data-act="in" aria-label="Zoom in">+</button>
+    <button type="button" data-act="reset">Reset</button>
+  </div>
+  <p class="sr-only" id="viewer-help">Use plus and minus to zoom, arrow keys to move the image when zoomed, zero to reset and Escape to close. On touch screens, pinch to zoom, drag to move and double-tap to zoom in or out.</p>
+</dialog>
+<script>
+(function(){
+  var dlg=document.getElementById('viewer'), stage=document.getElementById('viewer-stage'),
+      vimg=document.getElementById('viewer-img'), title=document.getElementById('viewer-title'),
+      level=document.getElementById('viewer-level'), opener=null;
+  var s=1, x=0, y=0, MIN=1, MAX=6, ptrs=new Map(), start=null, lastTap=0;
+
+  // Make every content image openable, including ones added later.
+  function enhance(img){
+    if(img.closest('.zoomable')||img.closest('dialog')||img.dataset.nozoom!==undefined) return;
+    var b=document.createElement('button'); b.type='button'; b.className='zoomable';
+    b.setAttribute('aria-label','Open larger view: '+(img.alt||'image'));
+    img.parentNode.insertBefore(b,img); b.appendChild(img);
+    var h=document.createElement('span'); h.className='hint'; h.setAttribute('aria-hidden','true'); h.textContent='Enlarge'; b.appendChild(h);
+    b.addEventListener('click',function(){open(img,b)});
+  }
+  function scan(root){ (root.querySelectorAll?root:document).querySelectorAll('main img').forEach(enhance); }
+  scan(document);
+  new MutationObserver(function(m){m.forEach(function(r){r.addedNodes.forEach(function(n){if(n.nodeType!==1)return; if(n.tagName==='IMG'&&n.closest('main'))enhance(n); else if(n.querySelectorAll)n.querySelectorAll('img').forEach(function(i){if(i.closest('main'))enhance(i)});})})}).observe(document.querySelector('main'),{childList:true,subtree:true});
+
+  function base(){ return {w:vimg.offsetWidth,h:vimg.offsetHeight,l:vimg.offsetLeft,t:vimg.offsetTop}; }
+  function clamp(){
+    var b=base(), sw=stage.clientWidth, sh=stage.clientHeight, w=b.w*s, h=b.h*s;
+    // keep image covering or centred within the stage
+    var minX = w>sw ? sw-b.l-w : (sw-w)/2-b.l, maxX = w>sw ? -b.l : minX;
+    var minY = h>sh ? sh-b.t-h : (sh-h)/2-b.t, maxY = h>sh ? -b.t : minY;
+    x=Math.min(maxX,Math.max(minX,x)); y=Math.min(maxY,Math.max(minY,y));
+  }
+  function apply(){ clamp(); vimg.style.transform='translate('+x+'px,'+y+'px) scale('+s+')'; stage.classList.toggle('zoomed',s>1); level.textContent=Math.round(s*100)+'%'; }
+  function zoomAt(ns,cx,cy){
+    ns=Math.min(MAX,Math.max(MIN,ns)); var b=base();
+    if(cx===undefined){cx=stage.clientWidth/2; cy=stage.clientHeight/2;}
+    // point under cursor stays fixed
+    var px=(cx-b.l-x)/s, py=(cy-b.t-y)/s;
+    s=ns; x=cx-b.l-px*s; y=cy-b.t-py*s;
+    if(s===1){x=0;y=0;} apply();
+  }
+  function reset(){ s=1;x=0;y=0;apply(); }
+  function open(img,btn){
+    opener=btn;
+    var cap=img.closest('figure')&&img.closest('figure').querySelector('figcaption');
+    title.textContent=cap?cap.textContent:(img.alt||'Image');
+    vimg.alt=img.alt||''; vimg.src=img.dataset.full||img.currentSrc||img.src;
+    reset(); dlg.showModal(); document.body.style.overflow='hidden';
+    dlg.querySelector('[data-act=close]').focus();
+    if(!vimg.complete) vimg.onload=reset;
+  }
+  function close(){ dlg.close(); }
+  dlg.addEventListener('close',function(){ document.body.style.overflow=''; vimg.removeAttribute('src'); if(opener) opener.focus(); });
+  dlg.addEventListener('click',function(e){
+    var a=e.target.closest('[data-act]'); if(!a) return;
+    var act=a.dataset.act;
+    if(act==='close') close(); else if(act==='in') zoomAt(s*1.5); else if(act==='out') zoomAt(s/1.5); else reset();
+  });
+  dlg.addEventListener('keydown',function(e){
+    var k=e.key, step=60;
+    if(k==='+'||k==='='){zoomAt(s*1.5);e.preventDefault();}
+    else if(k==='-'||k==='_'){zoomAt(s/1.5);e.preventDefault();}
+    else if(k==='0'){reset();e.preventDefault();}
+    else if(s>1&&k.indexOf('Arrow')===0){ if(k==='ArrowLeft')x+=step; if(k==='ArrowRight')x-=step; if(k==='ArrowUp')y+=step; if(k==='ArrowDown')y-=step; apply(); e.preventDefault(); }
+  });
+  stage.addEventListener('wheel',function(e){ e.preventDefault(); var r=stage.getBoundingClientRect(); zoomAt(s*Math.exp(-e.deltaY*0.0015),e.clientX-r.left,e.clientY-r.top); },{passive:false});
+  function mid(){ var p=[...ptrs.values()]; return {x:(p[0].x+p[1].x)/2,y:(p[0].y+p[1].y)/2,d:Math.hypot(p[0].x-p[1].x,p[0].y-p[1].y)}; }
+  stage.addEventListener('dragstart',function(e){e.preventDefault();});
+  stage.addEventListener('pointerdown',function(e){
+    if(e.pointerType==='mouse'&&e.button!==0) return;
+    e.preventDefault(); stage.setPointerCapture(e.pointerId); var r=stage.getBoundingClientRect();
+    ptrs.set(e.pointerId,{x:e.clientX-r.left,y:e.clientY-r.top});
+    if(ptrs.size===1){
+      var now=Date.now();
+      if(e.pointerType!=='mouse'&&now-lastTap<300){ var p=ptrs.get(e.pointerId); s>1?reset():zoomAt(2.5,p.x,p.y); lastTap=0; }
+      else lastTap=now;
+      start={x:x,y:y,px:e.clientX,py:e.clientY};
+    } else if(ptrs.size===2){ var m=mid(); start={s:s,d:m.d,mx:m.x,my:m.y,x:x,y:y}; }
+    if(s>1) stage.classList.add('dragging');
+  });
+  stage.addEventListener('pointermove',function(e){
+    if(!ptrs.has(e.pointerId)) return; var r=stage.getBoundingClientRect();
+    ptrs.set(e.pointerId,{x:e.clientX-r.left,y:e.clientY-r.top});
+    if(ptrs.size===1&&start&&start.px!==undefined){ x=start.x+(e.clientX-start.px); y=start.y+(e.clientY-start.py); apply(); }
+    else if(ptrs.size===2&&start&&start.d){
+      var m=mid(), b=base(), ns=Math.min(MAX,Math.max(MIN,start.s*m.d/start.d));
+      var px=(start.mx-b.l-start.x)/start.s, py=(start.my-b.t-start.y)/start.s;
+      s=ns; x=m.x-b.l-px*s; y=m.y-b.t-py*s; apply();
+    }
+  });
+  function up(e){ ptrs.delete(e.pointerId); if(ptrs.size===0){stage.classList.remove('dragging');start=null;} else if(ptrs.size===1){ var p=[...ptrs.values()][0], r=stage.getBoundingClientRect(); start={x:x,y:y,px:p.x+r.left,py:p.y+r.top}; } }
+  stage.addEventListener('pointerup',up); stage.addEventListener('pointercancel',up);
+  stage.addEventListener('dblclick',function(e){ var r=stage.getBoundingClientRect(); s>1?reset():zoomAt(2.5,e.clientX-r.left,e.clientY-r.top); });
+  window.addEventListener('resize',function(){ if(dlg.open) apply(); });
+})();
+</script>
+</body>
+</html>
