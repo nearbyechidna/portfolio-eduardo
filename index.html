@@ -39,7 +39,7 @@
   :focus-visible { outline:2px solid currentColor; outline-offset:3px; }
   .skip { position:absolute; left:-9999px; top:auto; } .skip:focus { left:16px; top:16px; background:var(--bg); color:var(--fg); padding:8px 12px; border:1px solid var(--line); z-index:10; }
   #work:focus { outline:none; }
-  h1,h2,h3,h4 { font-family:"OpenMono", ui-monospace, "Cascadia Mono", Consolas, monospace; }
+  h1,h2,h3 { font-family:"OpenMono", ui-monospace, "Cascadia Mono", Consolas, monospace; }
   h1 { font-size:1.5rem; font-weight:600; line-height:1.3; }
   h2 { font-size:.8125rem; font-weight:500; color:var(--muted); margin:72px 0 24px; padding-top:16px; border-top:1px solid var(--line); }
   h3 { font-size:1rem; font-weight:600; }
@@ -58,7 +58,7 @@
   dl.facts { display:grid; grid-template-columns:140px 1fr; gap:6px 24px; margin:24px 0; font-size:.9375rem; }
   dt { color:var(--muted); }
   .case h3 { font-size:1.25rem; margin-bottom:4px; }
-  .case h4 { font-size:1rem; font-weight:600; margin:32px 0 8px; }
+  .case h3.sub { font-size:1rem; font-weight:600; margin:32px 0 8px; }
   .lead-tight { margin-top:8px; }
   figure.narrow { max-width:440px; }
   .doclist { margin:8px 0 0 18px; }
@@ -73,7 +73,7 @@
   .results .num { font-size:1.5rem; font-weight:600; line-height:1.2; }
   .results span:last-child { color:var(--muted); }
   @media (max-width:560px) { .results > div { grid-template-columns:1fr; } }
-  .label { font-size:.8125rem; font-weight:500; color:var(--muted); margin:40px 0 -16px; text-transform:uppercase; letter-spacing:.04em; }
+  .label { font-size:.8125rem; font-weight:500; color:var(--muted); margin:40px 0 -16px; letter-spacing:.04em; }
   body::before { content:""; position:fixed; inset:-10%; z-index:-1; pointer-events:none;
     background:
       radial-gradient(80vw 70vh at 8% 0%, color-mix(in srgb, var(--glow-a) 100%, transparent) 0%, color-mix(in srgb, var(--glow-a) 70%, transparent) 25%, color-mix(in srgb, var(--glow-a) 38%, transparent) 50%, color-mix(in srgb, var(--glow-a) 12%, transparent) 75%, transparent 100%),
@@ -165,7 +165,7 @@
       <dt>Focus</dt><dd>Governance, web library, guidelines, WCAG accessibility, journey maps, optimisation efforts, roadmap, major initiatives, AI-enabled workflows and skills</dd>
     </dl>
 
-    <h4>Results</h4>
+    <h3 class="sub">Results</h3>
     <div class="results">
       <div><span class="num">50%</span><span>less time from content production to publishing</span></div>
       <div><span class="num">5,000%+</span><span>increase in job applications over 3 years</span></div>
@@ -173,10 +173,10 @@
       <div><span class="num">Every quarter</span><span>QXscore improvements across core features</span></div>
     </div>
 
-    <h4>The problem</h4>
+    <h3 class="sub">The problem</h3>
     <p>The Adecco Group runs dozens of brands, products and markets. Teams were solving the same interface problems in parallel, with inconsistent results, uneven accessibility and costly external tools. The group needed one shared foundation that could carry many brands without flattening them.</p>
 
-    <h4>What I owned</h4>
+    <h3 class="sub">What I owned</h3>
     <p>There was no group-wide web platform before. We built it from the ground up, and I was involved from the early concept phase. I owned the design system for web that the platform is built on, and every business unit now uses it to run its websites. One set of components, patterns and guidelines now sits behind all of them.</p>
     <p>The system is structured as an experience architecture: brand-agnostic foundations and design tokens at the base, then components, modules and templates, with brand foundations applied for flexible theming.</p>
 
@@ -186,15 +186,15 @@
     </figure>
 
     <p class="label">Key decisions</p>
-    <h4>Decision 1 — A shared process to build pages on the platform</h4>
+    <h3 class="sub">Decision 1 — A shared process to build pages on the platform</h3>
     <p>Pages were being built in different ways in different markets, often with external tools. I defined the process and built templates for communication between design, marketing and development, so any team could brief, design and build pages correctly on the platform. This moved work off external tools and saved the company significant cost.</p>
     <p>A process only matters if people use it. We went around the world onboarding teams market by market, which is how the system reached its current adoption.</p>
 
-    <h4>Decision 2 — One web library and one set of standards for every brand</h4>
+    <h3 class="sub">Decision 2 — One web library and one set of standards for every brand</h3>
     <p>I started and owned the initiative to centralise the web library and standardise guidelines across all brands: content, assets, information architecture and accessibility. Instead of one library per brand, brands now share the same building blocks and apply their own foundations on top.</p>
     <p>I managed the developer roadmap and workflow from start to finish. Every component is documented and linked across the design system hub (zeroheight), Storybook, Azure DevOps, Figma and Confluence, so designers, developers and product owners all work from the same source.</p>
 
-    <h4>AI-enabled documentation</h4>
+    <h3 class="sub">AI-enabled documentation</h3>
     <p>Documentation spread across five tools goes out of date quickly. I set up AI-enabled workflows to keep it connected and current:</p>
     <ul class="doclist">
       <li><strong>Discovery.</strong> AI-assisted desk research and benchmarking keep the team current on best practice, and insights are synthesised across journey maps and dashboards before decisions are made.</li>
@@ -204,11 +204,11 @@
       <li><strong>Handoff.</strong> Developers and agencies get consistent, structured specs, which cuts down back-and-forth during iteration.</li>
     </ul>
 
-    <h4>Decision 3 — An optimisation hub tied to the journey map</h4>
+    <h3 class="sub">Decision 3 — An optimisation hub tied to the journey map</h3>
     <p>Research and testing were happening in isolated pockets. I started the optimisation hub and its initiatives: A/B testing, usability testing, surveys and other research. I connected it to the customer journey map, so problems and opportunities are tracked against specific user journeys rather than in a backlog with no context.</p>
     <p>Each item is prioritised by effort and impact, giving teams across the group a shared, evidence-based view of what to fix next.</p>
 
-    <h4>Accessibility as a default</h4>
+    <h3 class="sub">Accessibility as a default</h3>
     <p>I provided WCAG expertise to design decisions, translating requirements into practical, usable patterns, and documented the scope, process, tooling and a testing checklist so accessibility is built in rather than checked after the fact.</p>
 
     <figure>
